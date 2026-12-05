@@ -1,0 +1,16 @@
+{
+  "name": "c4-skills",
+  "owner": {
+    "name": "Jan-Markus Langer"
+  },
+  "metadata": {
+    "description": "Agent skills for creating and maintaining C4 architecture diagrams."
+  },
+  "plugins": [
+    {
+      "name": "c4",
+      "source": "./",
+      "description": "Set up and maintain C4 architecture diagrams in any project: throwaway sketches (Mermaid/PlantUML) or a model-based Structurizr DSL workspace."
+    }
+  ]
+}

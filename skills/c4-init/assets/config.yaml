@@ -1,0 +1,43 @@
+# C4 diagram setup for this repository.
+# Written by the c4-init skill and read by all c4-* skills.
+# Edit by hand or run c4-init again to change it.
+version: 1
+
+# model  = single source of truth in Structurizr DSL; diagrams are views on the
+#          model and are kept up to date (c4-sync).
+# sketch = throwaway diagrams; each one stands alone and is not maintained.
+mode: model
+
+# model mode:  structurizr
+# sketch mode: mermaid | plantuml
+notation: structurizr
+
+# Folder for everything C4, relative to the repository root.
+root: docs/architecture
+
+# The software system this repository is about (the "system in scope").
+system:
+  id: system            # short identifier used in the DSL / diagram ids
+  name: My System
+  description: One sentence describing what the system does for whom.
+
+# Diagrams to create and maintain.
+# Core levels:   context, container, component, code
+# Supplementary: landscape, deployment, dynamic
+diagrams:
+  - context
+  - container
+
+# Containers (by id) that get a component diagram (L3). Empty = ask when needed.
+components_for: []
+
+# Deployment environments for deployment diagrams, e.g. [production, staging].
+environments: []
+
+# Sketch mode only: true = save sketches under <root>/sketches/,
+# false = only show them in the conversation.
+persist_sketches: true
+
+export:
+  format: svg            # svg | png
+  dir: docs/architecture/exports

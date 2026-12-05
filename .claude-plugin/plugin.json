@@ -1,0 +1,11 @@
+{
+  "name": "c4",
+  "version": "0.1.0",
+  "description": "Set up and maintain C4 architecture diagrams in any project: throwaway sketches (Mermaid/PlantUML) or a model-based Structurizr DSL workspace.",
+  "author": {
+    "name": "Jan-Markus Langer"
+  },
+  "repository": "https://github.com/janmarkuslanger/c4-skills",
+  "license": "Apache-2.0",
+  "keywords": ["c4", "architecture", "diagrams", "structurizr", "mermaid", "plantuml"]
+}
